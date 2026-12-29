@@ -128,16 +128,20 @@ cmake --build build --config Release --target BackroomsLiminal --parallel
 - `include/Camera.h`、`include/Shader.h` 来自课程提供的“上机准备”环境包
 - 环境包中的 CMake 安装包没有复制进仓库（本机使用 VS2022 自带 CMake 或系统 CMake 即可）
 
-## 提交提示
+## 公开仓库与提交信息
 
-本目录已经是初始化并完成本地提交的 Git 仓库。**远程公开仓库与腾讯文档表格需要你本人的代码托管账号**，我没有代为创建或上传。发布步骤示例（GitHub CLI 已登录的情况）：
+本项目已发布到公开 GitHub 仓库：
+
+**https://github.com/lzlzlzzxy/backrooms-liminal**
+
+- 默认分支：`main`；完整源码、着色器、程序化运行说明、8 张截图、Word/PDF/Markdown 说明文档、预编译 `dist/` 与 Git 提交历史均已上传。
+- 课程登记：仓库地址已填入腾讯文档《计算机图形图像处理 计科2404 5 6 登记表格》中 **刘浙（学号 2024003308，第 20 行）的 E20“仓库地址”单元格**。
+- 本地仓库已配置 `origin` 指向该仓库，后续更新只需：
 
 ```powershell
-# 在 BackroomsLiminal 目录下
-git remote add origin https://github.com/<你的用户名>/<仓库名>.git
-git branch -M main
-git push -u origin main
-# 然后把 https://github.com/<你的用户名>/<仓库名> 填入腾讯文档“上机实践”表中你所在的行
+git add -A
+git commit -m "your update message"
+git push origin main
 ```
 
 仓库内的 `.gitignore` 排除了 `build/`、`shots_ppm/` 与本地 IDE 文件；`dist/` 已包含可直接运行的 Release 程序，若希望仓库只保留源码，可在 `git rm -r --cached dist` 后提交，再让老师/同学按下文自行构建。建议保留 `dist/` 以免答辩现场没有编译环境。
