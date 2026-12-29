@@ -1,0 +1,16 @@
+# Build output
+/build/
+/out/
+/.vs/
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# Local screenshot raw frames
+/shots_ppm/
+*.ppm
+
+# Office temp files
+docs/~$*
+~$*

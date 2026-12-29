@@ -1,0 +1,11 @@
+# Backrooms: Liminal Descent - documented showcase viewpoints
+# Seed for these poses: 20261229 (world regenerates randomly on every normal launch)
+# Columns: name  x(m)  z(m)  yaw(deg)  pitch(deg)  flicker_time(s)
+01_spawn_atrium        34.20  34.20    90.0   0.0   2.0
+02_upper_gallery       63.00  19.80   180.0  -3.0   5.0
+03_descent_ramp        30.60  27.00   180.0  -5.0   6.0
+04_lower_damp_corridor  9.00  48.60     0.0  -2.0   7.0
+05_exit_door            5.40  12.60   -90.0   0.0   3.0
+06_watcher_corridor     5.40  48.60    90.0  -1.5   1.0
+07_abandoned_chair     34.20  39.00    78.7 -10.0   4.0
+08_ascent_east         27.00  19.80     0.0   2.5   6.0
